@@ -1,6 +1,6 @@
 [Read in English](#report-a-bug-or-suggest-an-improvement)
 
-# Fehler melden oder Verbesserung vorschlagen
+## Fehler melden oder Verbesserung vorschlagen
 
 [Feedback melden](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml) und im Formular den passenden Bereich auswählen:
 
