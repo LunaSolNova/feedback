@@ -1,15 +1,21 @@
-# LunaSolNova Feedback
+[Read in English](#report-a-bug-or-suggest-an-improvement)
 
-[Fehler melden oder Verbesserung vorschlagen / Report a bug or suggest an improvement](https://github.com/LunaSolNova/websites-feedback/issues/new?template=feedback.yml)
+# Fehler melden oder Verbesserung vorschlagen
 
-Im Formular den passenden Bereich auswählen. / Select the relevant area in the form:
+[Feedback melden](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.de.yml) und im Formular den passenden Bereich auswählen:
 
-- **Websites:** lunasolnova.dev, krizek.dev
-- **Room for Alibis**
-- **LoFi Notes**
+- Website lunasolnova.dev
+- App Room for Alibis
+- App LoFi Notes
 
-Die Meldungen sind öffentlich. Keine personenbezogenen Daten, privaten Notizen, Passwörter, vertraulichen Screenshots oder Sicherungen posten. Für vertrauliche Anliegen: [Kontakt im Impressum](https://lunasolnova.dev/legal/#contact).
+Meldungen sind öffentlich. Bitte keine persönlichen Daten, privaten Notizen, vertraulichen Screenshots oder Sicherungen anhängen. Für vertrauliche Anliegen stehen die [Kontaktangaben im Impressum](https://lunasolnova.dev/legal/#contact).
 
-Reports are public. Do not post personal data, private notes, passwords, sensitive screenshots or backups. For private matters, use the [contact details in the legal notice](https://lunasolnova.dev/en/legal/#contact).
+## Report a bug or suggest an improvement
 
-Dieses Repository enthält keinen Quellcode. / This repository does not contain source code.
+[Submit feedback](https://github.com/LunaSolNova/feedback/issues/new?template=feedback.en.yml) and select the relevant area in the form:
+
+- Website lunasolnova.dev
+- App Room for Alibis
+- App LoFi Notes
+
+Reports are public. Please do not attach personal data, private notes, sensitive screenshots or backups. For private enquiries, use the [contact details in the legal notice](https://lunasolnova.dev/en/legal/#contact).
